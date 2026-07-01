@@ -29,12 +29,15 @@ SECRET_KEY = os.environ['SECRET_KEY']
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = False
 
-ALLOWED_HOSTS = []
+ALLOWED_HOSTS = os.environ.get('ALLOWED_HOSTS', 'localhost,127.0.0.1').split(',')
 
 
 # Application definition
 
 INSTALLED_APPS = [
+    # 'apps.core' must precede the admin app config below so its
+    # templates/admin/ and static/ overrides win the app_directories lookup.
+    'apps.core',
     'apps.core.admin_apps.AllInAdminConfig',
     'django.contrib.auth',
     'django.contrib.contenttypes',
@@ -44,7 +47,6 @@ INSTALLED_APPS = [
 
     'import_export',
 
-    'apps.core',
     'apps.auto_filter',
     'apps.data_io',
 ]

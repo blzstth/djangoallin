@@ -1,0 +1,14 @@
+{% extends "admin/index.html" %}
+{% load i18n %}
+
+{% block content %}
+<div class="module" id="dashboard-intro">
+    <h2>{% translate "Welcome to the Django All-In feature dashboard" %}</h2>
+    <p>
+        {% blocktranslate %}Each installed app below is a self-contained Django admin
+        technique demo. As new features are added (auto filters, import/export, and
+        more), they will appear here as their own section.{% endblocktranslate %}
+    </p>
+</div>
+{{ block.super }}
+{% endblock %}

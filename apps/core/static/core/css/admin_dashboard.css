@@ -1,0 +1,10 @@
+#dashboard-intro {
+    padding: 12px 16px;
+    margin-bottom: 20px;
+    background: #f8f9fa;
+    border-left: 4px solid #447e9b;
+}
+
+#dashboard-intro h2 {
+    margin-top: 0;
+}
