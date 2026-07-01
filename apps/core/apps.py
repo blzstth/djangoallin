@@ -1,6 +1,7 @@
 from django.apps import AppConfig
 
 
-class AllinConfig(AppConfig):
+class CoreConfig(AppConfig):
     default_auto_field = 'django.db.models.BigAutoField'
-    name = 'allin'
+    name = 'apps.core'
+    verbose_name = 'Core / Dashboard'
